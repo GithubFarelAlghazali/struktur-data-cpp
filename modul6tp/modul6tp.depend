@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1793198864 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul6tp\main.cpp
+	"DLL.h"
+	<iostream>
+
+1793199145 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul6tp\dll.cpp
+	"DLL.h"
+	<iostream>
+
+1793198695 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul6tp\dll.h
+

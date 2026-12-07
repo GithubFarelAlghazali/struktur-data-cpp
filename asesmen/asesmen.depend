@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1795063831 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\asesmen\main.cpp
+	"adt.h"
+	<iostream>
+	<limits>
+
+1795047726 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\asesmen\functions.cpp
+	"adt.h"
+	<iostream>
+
+1795047653 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\asesmen\adt.h
+	<string>
+

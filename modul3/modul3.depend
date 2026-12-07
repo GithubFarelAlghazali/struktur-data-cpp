@@ -1,0 +1,34 @@
+# depslib dependency file v1.0
+1791270094 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul3\mahasiswa.cpp
+	<iostream>
+	"mahasiswa.h"
+
+1791270461 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul3\mahasiswa.h
+
+1791336365 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul3\kerucut.cpp
+	"kerucut.h"
+	<iostream>
+	<numbers>
+
+1791335833 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul3\kerucut.h
+
+1791341183 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul3\main.cpp
+	<iostream>
+
+1791337918 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul3\pelajaran.h
+	<string>
+
+1791337947 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul3\pelajaran.cpp
+	"pelajaran.h"
+	<iostream>
+
+1791339242 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul3\nilaimhs.cpp
+	"nilaimhs.h"
+	<iostream>
+
+1791339320 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul3\nilaimhs.h
+	<string>
+
+1791341226 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul3\tukerarray.cpp
+	<iostream>
+

@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1792061099 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul4\main.cpp
+	<iostream>
+	"SLL.h"
+
+1792060760 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul4\list.cpp
+	<iostream>
+	"list.h"
+
+1792060740 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul4\list.h
+	<iostream>
+
+1792060292 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul4\sll.cpp
+	"SLL.h"
+
+1792060098 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul4\sll.h
+	<iostream>
+	<string>
+

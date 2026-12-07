@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1792479204 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul5\main.cpp
+	"singlylist.h"
+	<iostream>
+
+1792479268 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul5\singlylist.cpp
+	"singlylist.h"
+
+1792479137 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul5\singlylist.h
+	<iostream>
+

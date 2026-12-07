@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1794318757 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul8q\queue.cpp
+	"queue.h"
+	<iostream>
+
+1794317677 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul8q\queue.h
+
+1794318905 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul8q\main.cpp
+	"queue.h"
+	<iostream>
+

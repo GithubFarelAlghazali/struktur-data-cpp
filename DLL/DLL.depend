@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1740933562 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\dll\main.cpp
+	<iostream>
+
+1793082450 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\dll\doublylist.cpp
+	"doublylist.h"
+
+1793083550 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\dll\doublylist.h
+	<iostream>
+

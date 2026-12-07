@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1794225979 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul7tp\main.cpp
+	"stack.h"
+	<iostream>
+
+1794225454 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul7tp\stack.h
+
+1794226034 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul7tp\stack.cpp
+	"stack.h"
+	<iostream>
+

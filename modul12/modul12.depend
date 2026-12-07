@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1796134235 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul12\main.cpp
+	"tree.h"
+	<iostream>
+
+1796133916 source:c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul12\tree.cpp
+	"tree.h"
+	<iostream>
+
+1796133804 c:\users\user\documents\belajar-ges\belajar-cpp\strukdat_smt3\modul12\tree.h
+	<iostream>
+
